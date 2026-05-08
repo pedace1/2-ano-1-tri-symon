@@ -1,0 +1,108 @@
+/* RESET BÁSICO (remove espaçamentos padrão do navegador) */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+ 
+/* COR DE FUNDO E FONTE GERAL */
+body {
+    background-color: #1a1a2e; /* fundo escuro retrô */
+    color: #ffffff; /* texto branco */
+    font-family: 'Courier New', Courier, monospace; /* estilo antigo */
+    padding: 20px;
+}
+ 
+/* TÍTULO PRINCIPAL */
+h1 {
+    text-align: center;
+    font-size: 40px;
+    color: #ff00ff; /* rosa neon */
+    margin-bottom: 20px;
+    text-shadow: 2px 2px #00ffff; /* efeito neon */
+}
+ 
+/* SUBTÍTULOS */
+h2 {
+    color: #00ffff; /* azul neon */
+    margin-bottom: 10px;
+}
+ 
+/* LISTA DE FILMES */
+ul {
+    list-style-type: square;
+    margin: 20px;
+    padding: 10px;
+    background-color: #16213e;
+    border: 2px solid #0f3460;
+    border-radius: 10px;
+}
+ 
+/* ITENS DA LISTA */
+ul li {
+    margin-bottom: 8px;
+}
+ 
+/* TABELA DE PREÇOS */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+    background-color: #0f3460;
+}
+ 
+/* CABEÇALHO DA TABELA */
+th {
+    background-color: #e94560;
+    color: white;
+    padding: 10px;
+    border: 2px solid #ffffff;
+}
+ 
+/* CÉLULAS */
+td {
+    padding: 10px;
+    text-align: center;
+    border: 2px solid #ffffff;
+}
+ 
+/* LINHAS ALTERNADAS */
+tr:nth-child(even) {
+    background-color: #16213e;
+}
+ 
+/* LINKS */
+a {
+    color: #00ffff;
+    text-decoration: none;
+    font-weight: bold;
+}
+ 
+/* EFEITO AO PASSAR O MOUSE */
+a:hover {
+    color: #ff00ff;
+    text-decoration: underline;
+}
+ 
+/* CAIXAS (SEÇÕES) */
+.section {
+    margin-top: 20px;
+    padding: 15px;
+    border: 2px dashed #ff00ff;
+    background-color: #16213e;
+    border-radius: 10px;
+}
+ 
+/* EFEITO EXTRA: ESTILO VHS */
+.vhs {
+    background: linear-gradient(
+        90deg,
+        #000 0%,
+        #222 50%,
+        #000 100%
+    );
+    padding: 10px;
+    border: 3px solid #333;
+    box-shadow: 0 0 10px #000;
+}
+ 
